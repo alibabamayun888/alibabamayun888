@@ -1,4 +1,4 @@
-# alibabamayun888 Game Source, Poker AI, and Chinese Metaphysics Projects
+# aTexas Hold'em  Source, Poker AI, and Chinese Metaphysics Projects
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [Project hub](https://alibabamayun888.github.io/alibabamayun888/)
 
