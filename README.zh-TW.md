@@ -1,4 +1,4 @@
-# alibabamayun888 遊戲原始碼、撲克 AI 與傳統術數專案
+# alibabamayun888 遊德州原始碼、德州撲克俱樂部、撲克 AI 與傳統術數專案
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [專案首頁](https://alibabamayun888.github.io/alibabamayun888/)
 
