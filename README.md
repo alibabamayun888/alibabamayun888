@@ -1,4 +1,4 @@
-# alibabamayun888 德州源码、州扑克俱乐部、德州金币、扑克 AI 与传统周易易经术数项目
+# 德州源码、州扑克俱乐部、德州金币、扑克 AI 与传统周易易经术数项目
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [项目主页](https://alibabamayun888.github.io/alibabamayun888/)
 
