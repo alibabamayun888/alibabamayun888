@@ -13,10 +13,15 @@
 | --- | --- | --- |
 --------------------------------------------------------
 | [Poker Club Platform](https://github.com/alibabamayun888/poker-club-platform) | 私人牌桌、俱乐部、联盟、SNG、MTT | Unity、C++ |
+
 | [Texas Hold'em Coin Lobby](https://github.com/alibabamayun888/texas-holdem-coin-lobby) | 金币/积分大厅、AOF、短牌、SNG、MTT | Unity、C++、TARS |
+
 | [PokerArena](https://github.com/alibabamayun888/PokerArena-Competition-Platform) | SNG、MTT、竞技排名、赛事门票流程 | Unity；C++/Java 方案 |
+
 | [Poker GTO Trainer](https://github.com/alibabamayun888/poker-gto-trainer) | CFR、扑克策略研究、基准测试 | C/C++、CMake |
+
 | [Fishing Game Source](https://github.com/alibabamayun888/fishing-game-source) | 金币大厅、经典捕鱼、比赛和玉石场 | Cocos Creator、C++ |
+
 | [CosmicChart](https://github.com/alibabamayun888/CosmicChart-Metaphysics-Engine) | 四柱八字、关系图、七政四余、五行趋势 | HTML、JavaScript、Layui |
 ---------------
 
