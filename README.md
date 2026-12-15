@@ -1,4 +1,7 @@
-# 德州源码、德州扑克源码、州扑克俱乐部、德州金币、扑克 AI 与传统周易易经术数项目
+# 德州扑克源码与捕鱼周易导航｜Texas Hold'em Poker Source Code & Project Hub
+
+**德州扑克源码、德州积分大厅、扑克 GTO AI、捕鱼游戏、周易易经术数项目导航**  
+**Project hub for Texas Hold'em platforms, Poker GTO AI, Fishing Games & Chinese Metaphysics Software**
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [项目主页](https://alibabamayun888.github.io/alibabamayun888/)
 
@@ -8,13 +11,20 @@
 
 | 项目 | 核心内容 | 主要技术 |
 | --- | --- | --- |
+--------------------------------------------------------
 | [Poker Club Platform](https://github.com/alibabamayun888/poker-club-platform) | 私人牌桌、俱乐部、联盟、SNG、MTT | Unity、C++ |
 | [Texas Hold'em Coin Lobby](https://github.com/alibabamayun888/texas-holdem-coin-lobby) | 金币/积分大厅、AOF、短牌、SNG、MTT | Unity、C++、TARS |
 | [PokerArena](https://github.com/alibabamayun888/PokerArena-Competition-Platform) | SNG、MTT、竞技排名、赛事门票流程 | Unity；C++/Java 方案 |
 | [Poker GTO Trainer](https://github.com/alibabamayun888/poker-gto-trainer) | CFR、扑克策略研究、基准测试 | C/C++、CMake |
 | [Fishing Game Source](https://github.com/alibabamayun888/fishing-game-source) | 金币大厅、经典捕鱼、比赛和玉石场 | Cocos Creator、C++ |
 | [CosmicChart](https://github.com/alibabamayun888/CosmicChart-Metaphysics-Engine) | 四柱八字、关系图、七政四余、五行趋势 | HTML、JavaScript、Layui |
-
+---------------
+| 德州扑克俱乐部平台 | 私人牌桌、俱乐部、联盟、SNG、MTT | Unity、C++ | [Poker Club Platform](https://github.com/alibabamayun888/poker-club-platform) |
+| 德州金币/积分大厅 | 金币大厅、AOF、短牌、SNG、MTT | Unity、C++、TARS | [Coin Lobby](https://github.com/alibabamayun888/texas-holdem-coin-lobby) |
+| PokerArena 竞技赛事 | SNG、MTT、竞技排名、赛事门票 | Unity、C++/Java | [PokerArena](https://github.com/alibabamayun888/poker-arena) |
+| 扑克 GTO 训练器 | CFR、策略研究、基准测试 | C/C++、CMake | [GTO Trainer](https://github.com/alibabamayun888/poker-gto-trainer) |
+| 捕鱼游戏源码 | 金币大厅、经典捕鱼、比赛场 | Cocos Creator、C++ | [Fishing Game](https://github.com/alibabamayun888/fishing-game-source) |
+| CosmicChart 术数 | 四柱八字、七政四余、五行趋势 | HTML、JavaScript | [CosmicChart](https://github.com/alibabamayun888/cosmic-chart) |
 ## 项目预览
 
 ### 德州扑克俱乐部平台
